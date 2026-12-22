@@ -1,10 +1,3 @@
-"""
-users.py - Week 10: everything about users, now stored in the database.
-
-generate_hash and is_valid_hash are the Week 9 functions, unchanged.
-register_user and login_user keep the same shape: they return (True or False, message).
-"""
-
 import sqlite3
 
 import bcrypt

@@ -1,8 +1,3 @@
-"""
-schema.py - Week 10: create the tables.
-"""
-
-
 def create_user_table(conn):
     """Create the users table if it is not there yet."""
     cur = conn.cursor()
