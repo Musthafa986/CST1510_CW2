@@ -2,6 +2,8 @@
 
 A Streamlit web app where a registered user can log in, browse and search COVID-19 data for 231 countries, see a dashboard of charts, add, edit and delete rows, and ask an AI questions about the data. It is coursework for CST1510, built week by week from an API to a database to a web app.
 
+**Live App:** https://cst1510cw2-zircssfomujxkef7ntkja3.streamlit.app
+
 **Data:** COVID-19 cases and deaths by country from the free disease.sh API: https://disease.sh/v3/covid-19/countries
 
 ## Run it
