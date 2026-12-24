@@ -12,7 +12,6 @@ SYSTEM_PROMPT = (
     "contain the answer, say so instead of guessing. Keep answers short."
 )
 
-
 def build_data_summary(df, sample_rows=5):
     """Turn a DataFrame into a short piece of text the AI can read.
 
@@ -35,12 +34,10 @@ def build_data_summary(df, sample_rows=5):
     lines.append(df.head(sample_rows).to_string(index=False))
     return "\n".join(lines)
 
-
 def make_client(api_key):
     """Create the AI client for the provider chosen above."""
     settings = AI_SETTINGS[AI_PROVIDER]
     return OpenAI(api_key=api_key, base_url=settings["base_url"])
-
 
 def ask_ai(question, df, api_key=None, history=None, client=None):
     """Ask one question about the data. Returns the answer as text.

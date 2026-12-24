@@ -1,6 +1,5 @@
 import streamlit as st
 
-
 def init_session():
     """Make sure the three login values exist."""
     if "logged_in" not in st.session_state:
@@ -8,18 +7,15 @@ def init_session():
         st.session_state["username"] = ""
         st.session_state["role"] = ""
 
-
 def log_in(username, role):
     st.session_state["logged_in"] = True
     st.session_state["username"] = username
     st.session_state["role"] = role
 
-
 def log_out():
     st.session_state["logged_in"] = False
     st.session_state["username"] = ""
     st.session_state["role"] = ""
-
 
 def require_login():
     """Put this at the top of every page that needs a login. Logged out? The page stops here."""

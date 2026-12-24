@@ -1,7 +1,3 @@
-"""
-pages/4_Ask_AI.py - Week 12: chat with an AI about your data.
-"""
-
 import os
 
 import streamlit as st
@@ -13,7 +9,6 @@ from app_model.session import require_login
 
 st.set_page_config(page_title="Ask AI", layout="wide")
 require_login()
-
 
 def find_api_key():
     """Look in an environment variable first, then in .streamlit/secrets.toml."""
