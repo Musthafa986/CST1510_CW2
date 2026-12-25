@@ -10,6 +10,7 @@ from pathlib import Path
 import streamlit as st
 
 from app_model.db import connect_database
+from app_model.models import User
 from app_model.records import count_records, load_csv
 from app_model.schema import create_user_table
 from app_model.session import init_session, log_in, log_out
@@ -50,8 +51,8 @@ else:
         if submitted:
             ok, message = login_user(conn, username, password)
             if ok:
-                user = get_user(conn, username.strip())
-                log_in(user[1], user[3])
+                user = User.from_row(get_user(conn, username.strip()))
+                log_in(user.username, user.role)
                 st.rerun()
             else:
                 st.error(message)
